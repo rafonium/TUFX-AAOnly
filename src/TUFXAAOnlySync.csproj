@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>TUFXAAOnlySync</AssemblyName>
+    <RootNamespace>TUFXAAOnly</RootNamespace>
+    <KspUseCore>true</KspUseCore>
+    <KspDevVerifyOutput>true</KspDevVerifyOutput>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Version>1.2.0</Version>
+    <Authors>rafonium</Authors>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>
